@@ -1,36 +1,40 @@
-<h1 align="center">Hi  👋, I'm Mohamed</h1>
-<h3 align="center">I’m a Data Engineer passionate about exploring data, finding patterns, and turning numbers into meaningful insights.
-Find out more about me & feel free to connect with me here.</h3>
+<h1 align="center">Hi 👋, I'm Mohamed</h1>
+<p align="center">
+  <b>Data Engineer · AI Enthusiast</b><br/>
+  I build data pipelines by day and AI projects out of curiosity.<br/>
+</p>
 
+---
 
-## 🙋‍♂️ About Me
+## 🙋‍♂️ About me
+- 🛠️ **Data Engineer:** I design and build pipelines end to end: ingestion, orchestration, warehouse modelling and data quality
+- 🤖 **AI enthusiast:** I build AI projects to explore what LLMs and agents can really do, beyond the hype
 
-- 🔍 I like digging into data, making it **clean, understandable, and useful for decision-making.**
+## 🧰 Tech stack
+**Data engineering**
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?logo=snowflake&logoColor=white)
+![Teradata](https://img.shields.io/badge/Teradata-F37440?logo=teradata&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?logo=dbt&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
 
-- 🎯 Currently strengthening my skills in **Data & AI**
+**AI**
+![Claude](https://img.shields.io/badge/Claude%20API-D97757?logo=anthropic&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+![Langfuse](https://img.shields.io/badge/Langfuse-0A0A0A)
+![RAG](https://img.shields.io/badge/RAG-6E40C9?style=flat-square)
+![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LLM Evals](https://img.shields.io/badge/LLM%20Evals-6E40C9)
 
-- ⚡ **Curious, friendly, and always eager to learn and collaborate.**
-
-## 🚀 Languages and Tools:
-
-<p align="left"> 
-    <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png"/> </a>
-    <a href="https://flask.palletsprojects.com/en/2.1.x/" target="_blank"> <img src="https://img.icons8.com/ios-filled/50/undefined/flask.png"/> </a>
-    <a href="https://spring.io/projects/spring-boot" target="_blank"> <img src="https://img.icons8.com/color/48/000000/spring-logo.png"/> </a> 
-    <a href="https://www.eclipse.org/" target="_blank"> <img src="https://img.icons8.com/officel/40/undefined/java-eclipse.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a>
-    <a href="https://code.visualstudio.com/"><img src="https://img.icons8.com/color/48/undefined/visual-studio-code-2019.png"/></a> 
-    <a href="https://www.rstudio.com/"><img src="https://img.icons8.com/fluency/48/undefined/rstudio.png"/></a>
-    <a href="https://www.mathworks.com/"><img src="https://img.icons8.com/fluency/48/undefined/matlab.png"/></a>
-    <a href=""></a>
-    <a href="https://www.anaconda.com/"><img src="https://img.icons8.com/fluency/48/undefined/anaconda--v2.png"/></a>
-    <a href="https://notepad-plus-plus.org/"><img src="https://img.icons8.com/color/48/undefined/notepad-plus-plus.png"/></a>
-    <a href="https://powerbi.microsoft.com/fr-be/"><img src="https://img.icons8.com/color/48/undefined/power-bi.png"/></a>
-    
-
+**Apps and BI**
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logoColor=black)
    
    
 </p>
